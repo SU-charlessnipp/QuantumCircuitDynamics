@@ -1,0 +1,6 @@
+- visualization of multi-qubit states by their individual reduced density matrices on the bloch sphere
+- visualization of multi-qubit states by their individual measurement probabilities
+- single and multi qubit universal gate set
+- measurement gates
+- output distributions
+- noise channels (Lindbladian, Markovian, Non-markovian)
